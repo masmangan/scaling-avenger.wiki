@@ -1,7 +1,6 @@
 Welcome to the scaling-avenger wiki!
 
-Atividades essenci# ais
+# Atividades essenciais
 
-casos de * uso: cálculo de complexidade funcional, geração de testes.
+* casos de uso: cálculo de complexidade funcional, geração de testes.
 * classes: PIM/PDM, geração de código, engenharia reversa, OCL.
-
